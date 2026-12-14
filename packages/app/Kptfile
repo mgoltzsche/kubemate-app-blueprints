@@ -23,7 +23,7 @@ status:
           - message: set field value to "nginxdemos/nginx-hello"
             severity: info
             resourceRef:
-              apiVersion: skaffold/v3alpha1
+              apiVersion: skaffold/v4beta14
               kind: Config
               name: data
             field:
