@@ -4,7 +4,7 @@
 
 KPT_IMAGE ?= ghcr.io/kptdev/kpt:v1.0.1
 KPT_PKG_UPDATE_STRATEGY ?= resource-merge
-YQ_IMAGE ?= mikefarah/yq:4.54.1
+YQ_IMAGE ?= mikefarah/yq:4.55.1
 SKAFFOLD_IMAGE ?= gcr.io/k8s-skaffold/skaffold:v2.26.0
 SKAFFOLD_OPTS ?=
 KUBECONFIG ?= $$HOME/.kube/config
